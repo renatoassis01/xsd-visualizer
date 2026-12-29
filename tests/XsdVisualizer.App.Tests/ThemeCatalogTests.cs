@@ -25,12 +25,12 @@ public class ThemeCatalogTests
     {
         Assert.Equal(
             [ThemeChoice.System, ThemeChoice.Light, ThemeChoice.Dark, ThemeChoice.Indigo, ThemeChoice.GitHubLight, ThemeChoice.GitHubDark,
-             ThemeChoice.Dracula, ThemeChoice.GruvboxLight, ThemeChoice.Andromeda, ThemeChoice.OneLight, ThemeChoice.OneDark,
+             ThemeChoice.Dracula, ThemeChoice.CushtyDark, ThemeChoice.GruvboxLight, ThemeChoice.Andromeda, ThemeChoice.OneLight, ThemeChoice.OneDark,
              ThemeChoice.Nord, ThemeChoice.CatppuccinLatte, ThemeChoice.CatppuccinMocha, ThemeChoice.TokyoNight,
              ThemeChoice.TokyoNightStorm, ThemeChoice.TokyoNightMoon, ThemeChoice.TokyoNightDay],
             ThemeCatalog.All.Select(t => t.Choice));
         Assert.Equal(
-            ["Dracula", "Andromeda", "One Dark", "Nord", "Catppuccin Mocha", "Tokyo Night", "Tokyo Night Storm", "Tokyo Night Moon"],
+            ["Dracula", "Cushty Dark", "Andromeda", "One Dark", "Nord", "Catppuccin Mocha", "Tokyo Night", "Tokyo Night Storm", "Tokyo Night Moon"],
             ThemeCatalog.All.Where(t => t.Mode == ThemeMode.Dark && t.IsNamed).Select(t => t.Name).Where(n => !n.StartsWith("GitHub")));
     }
 

@@ -202,6 +202,15 @@ public static class ThemeCatalog
         DiffAddedLine: "#0F2A22", DiffRemovedLine: "#2F1A22", DiffModifiedLine: "#2B2415", DiffBlankLine: "#0B1220",
         IssueError: "#F87171", IssueWarning: "#FBBF24");
 
+    private static readonly ThemeColors CushtyDark = new(
+        Window: "#121217", Panel: "#1C1D24", Editor: "#1C1C24", Selection: "#332F76", Hover: "#292A34", Border: "#474757",
+        Text: "#EDEDF2", TextMuted: "#A6A8B7", Accent: "#898AFF", OnAccent: "#121217", Link: "#A1A2FF",
+        SyntaxTag: "#EDEDF2", SyntaxAttribute: "#FFB574", SyntaxValue: "#79C0FF", SyntaxComment: "#A6A8B7",
+        SyntaxDeclaration: "#C5C6D4", SyntaxEntity: "#FFB574", SyntaxCData: "#79C0FF",
+        DiffAdded: "#4ADE80", DiffRemoved: "#FF8585", DiffModified: "#FFB574",
+        DiffAddedLine: "#163126", DiffRemovedLine: "#3C202B", DiffModifiedLine: "#352D1E", DiffBlankLine: "#21222A",
+        IssueError: "#FF8585", IssueWarning: "#FFB574");
+
     public static IReadOnlyList<AppTheme> All { get; } =
     [
         new(ThemeChoice.System, "System", ThemeMode.System, DefaultLight, DefaultDark),
@@ -211,6 +220,7 @@ public static class ThemeCatalog
         new(ThemeChoice.GitHubLight, "GitHub Light", ThemeMode.Light, GitHubLight, GitHubLight),
         new(ThemeChoice.GitHubDark, "GitHub Dark", ThemeMode.Dark, GitHubDark, GitHubDark),
         new(ThemeChoice.Dracula, "Dracula", ThemeMode.Dark, Dracula, Dracula),
+        new(ThemeChoice.CushtyDark, "Cushty Dark", ThemeMode.Dark, CushtyDark, CushtyDark),
         new(ThemeChoice.GruvboxLight, "Gruvbox Light", ThemeMode.Light, GruvboxLight, GruvboxLight),
         new(ThemeChoice.Andromeda, "Andromeda", ThemeMode.Dark, Andromeda, Andromeda),
         new(ThemeChoice.OneLight, "One Light", ThemeMode.Light, OneLight, OneLight),

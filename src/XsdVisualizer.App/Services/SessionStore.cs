@@ -7,7 +7,7 @@ namespace XsdVisualizer.App.Services;
 public enum ThemeChoice
 {
     System, Light, Dark, GitHubLight, GitHubDark, Dracula, GruvboxLight, Andromeda,
-    OneLight, OneDark, Nord, CatppuccinLatte, CatppuccinMocha, TokyoNight, TokyoNightStorm, TokyoNightMoon, TokyoNightDay,
+    OneLight, OneDark, Nord, CatppuccinLatte, CatppuccinMocha, TokyoNight, TokyoNightStorm, TokyoNightMoon, TokyoNightDay, CushtyDark,
     Indigo,
 }
 
